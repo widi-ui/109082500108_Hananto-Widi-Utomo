@@ -376,7 +376,7 @@ int main(){
 ### Output Guided 2 :
 
 ##### Output 1
-![Screenshot Output Guided 2](https://github.com/widi-ui/109082500108_Hananto-Widi-Utomo/blob/main/Modul8/Output/Screenshot_Guided2.png?raw=true)
+![Screenshot Output Guided 2]()
 
 penjelasan guided 2
 Program ini membuat ADT queue dengan representasi tabel untuk menyimpan nama. `queue.h` berisi konstanta `MAKSIMAL` bernilai 5, `struct queue` (array `nama` berukuran `MAKSIMAL`, `head`, dan `tail`), dan prototype prosedur. File `queue.cpp` asli menyimpan tiga implementasi sebagai alternatif untuk `isFull`, `enQueue`, `deQueue`, dan `viewQueue`: implementasi 1 (head diam, tail bergerak), implementasi 2 (head dan tail bergerak), dan implementasi 3 (circular). Laporan ini memakai implementasi 1, yang aktif pada program.
@@ -511,7 +511,7 @@ int main() {
 ### Output Unguided 1 :
 
 ##### Output 1
-![Screenshot Output Unguided 1_1](https://github.com/widi-ui/109082500108_Hananto-Widi-Utomo/blob/main/Modul8/Output/Screenshot_1.png?raw=true)
+![Screenshot Output Unguided 1_1](https://github.com/widi-ui/109082500108_Hananto-Widi-Utomo/blob/main/Modul8/Output/output1.png?raw=true)
 
 penjelasan unguided 1
 Soal ini meminta ADT Queue berbasis array dengan prosedur `createQueue`, `isEmptyQueue`, `isFullQueue`, `enqueue`, `dequeue`, dan `printInfo`, yang diimplementasikan dengan alternatif 1 (head diam, tail bergerak). `queueU.h` berisi konstanta `MAX` bernilai 5, `typedef int infotype`, `struct Queue`, dan prototype semua prosedur. `queue1.cpp` berisi isi prosedur, dan `mainU.cpp` berisi program utama dari soal.
@@ -596,7 +596,7 @@ void printInfo(Queue Q) {
 ### Output Unguided 2 :
 
 ##### Output 1
-![Screenshot Output Unguided 2_1](https://github.com/widi-ui/109082500108_Hananto-Widi-Utomo/blob/main/Modul8/Output/Screenshot_2.png?raw=true)
+![Screenshot Output Unguided 2_1](https://github.com/widi-ui/109082500108_Hananto-Widi-Utomo/blob/main/Modul8/Output/output2.png?raw=true)
 
 penjelasan unguided 2
 Soal kedua meminta alternatif 2, yaitu `head` dan `tail` sama-sama bergerak. `createQueue`, `isEmptyQueue`, dan `printInfo` sama dengan soal 1. Perbedaannya ada di `isFullQueue`, `enqueue`, dan `dequeue`.
@@ -676,7 +676,7 @@ void printInfo(Queue Q) {
 ### Output Unguided 3 :
 
 ##### Output 1
-![Screenshot Output Unguided 3_1](https://github.com/widi-ui/109082500108_Hananto-Widi-Utomo/blob/main/Modul8/Output/Screenshot_3.png?raw=true)
+![Screenshot Output Unguided 3_1](https://github.com/widi-ui/109082500108_Hananto-Widi-Utomo/blob/main/Modul8/Output/output3.png?raw=true)
 
 penjelasan unguided 3
 Soal ketiga meminta alternatif 3, yaitu `head` dan `tail` berputar mengelilingi array. Materi menyebut strategi ini circular buffer [1]. `createQueue` dan `isEmptyQueue` sama dengan soal sebelumnya. Perbedaannya ada di `isFullQueue`, `enqueue`, `dequeue`, dan `printInfo`.

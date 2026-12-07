@@ -771,7 +771,7 @@ int main() {
 ### Output Unguided 1 :
 
 ##### Output 1
-![Screenshot Output Unguided 10_1](https://github.com/widi-ui/109082500108_Hananto-Widi-Utomo/blob/main/Modul10/Output/Output1.png?raw=true)
+![Screenshot Output Unguided 10_3](https://github.com/widi-ui/109082500108_Hananto-Widi-Utomo/blob/main/Modul10/Output/1.png?raw=true)
 
 penjelasan unguided 1
 Pada soal pertama, dibuat struktur dasar ADT *Binary Search Tree* yang mencakup fungsi alokasi memori `alokasi`, penyisipan simpul `insertNode`, pencarian simpul `findNode`, dan tampilan data `printInorder`.
@@ -816,7 +816,7 @@ int main() {
 ### Output Unguided 2 :
 
 ##### Output 1
-![Screenshot Output Unguided 10_2](https://github.com/widi-ui/109082500108_Hananto-Widi-Utomo/blob/main/Modul10/Output/Output2.png?raw=true)
+![Screenshot Output Unguided 10_3](https://github.com/widi-ui/109082500108_Hananto-Widi-Utomo/blob/main/Modul10/Output/2.png?raw=true)
 
 penjelasan unguided 2
 Pada soal kedua, ADT BST ditambahkan tiga fungsi rekursif untuk menghitung statistik struktur *tree*, yaitu `hitungJumlahNode`, `hitungTotalInfo`, dan `hitungKedalaman`.
@@ -869,7 +869,7 @@ int main() {
 ### Output Unguided 3 :
 
 ##### Output 1
-![Screenshot Output Unguided 10_3](https://github.com/widi-ui/109082500108_Hananto-Widi-Utomo/blob/main/Modul10/Output/Output3.png?raw=true)
+![Screenshot Output Unguided 10_3](https://github.com/widi-ui/109082500108_Hananto-Widi-Utomo/blob/main/Modul10/Output/3.png?raw=true)
 
 penjelasan unguided 3
 Pada soal ketiga, program menampilkan isi *tree* menggunakan dua metode penelusuran lain, yaitu `printPreorder` dan `printPostorder`.
